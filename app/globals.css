@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0c0d;
+  --card: #1c1f23;
+  --border: #1c1f23;
+  --muted: #9aa3ad;
+  --text: #e7eaf0;
+  --accent-blue: #3b82f6;
+  --accent-green: #7cfc00;
+  --accent-purple: #8b5cf6;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-text;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-wide;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
